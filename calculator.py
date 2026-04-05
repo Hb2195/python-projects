@@ -1,4 +1,21 @@
-num1 = input("Enter first number")
-num2 = input("Enter second number")
-result = int(num1) + int(num2)
-print("Answer is:", result)
+print("Welcome to my calculator")
+
+num1 = int(input("Enter first number: "))
+num2 = int(input("Enter second number: "))
+
+operation = input("Choose +, -, or *,/: ")
+
+if operation == "+":
+    print("Answer is:", num1 + num2)
+
+elif operation == "-":
+    print("Answer is:", num1 - num2)
+
+elif operation == "*":
+    print("Answer is:", num1 * num2)
+
+elif operation == "/":
+    print("Answer is:", num1 / num2)
+
+else:
+    print("Invalid operation")
