@@ -1,5 +1,6 @@
-print("Welcome to my calculator")
-
+while True:
+    print("\n--- Calculator ---")
+    
 num1 = int(input("Enter first number: "))
 num2 = int(input("Enter second number: "))
 
@@ -19,3 +20,9 @@ elif operation == "/":
 
 else:
     print("Invalid operation")
+   
+    again = input("Do you want to calculate again? (yes/no): ")
+
+    if again == "no":
+        print("Goodbye!")
+        break
